@@ -1,0 +1,64 @@
+hero ERR {
+  "error": {
+    "message": "The model 'gpt-image-1' does not exist.",
+    "type": "image_generation_user_error",
+    "param": "model",
+    "code": "invalid_value"
+  }
+}
+rings ERR {
+  "error": {
+    "message": "The model 'gpt-image-1' does not exist.",
+    "type": "image_generation_user_error",
+    "param": "model",
+    "code": "invalid_value"
+  }
+}
+handstand ERR {
+  "error": {
+    "message": "The model 'gpt-image-1' does not exist.",
+    "type": "image_generation_user_error",
+    "param": "model",
+    "code": "invalid_value"
+  }
+}
+barbell ERR {
+  "error": {
+    "message": "The model 'gpt-image-1' does not exist.",
+    "type": "image_generation_user_error",
+    "param": "model",
+    "code": "invalid_value"
+  }
+}
+kitchen ERR {
+  "error": {
+    "message": "The model 'gpt-image-1' does not exist.",
+    "type": "image_generation_user_error",
+    "param": "model",
+    "code": "invalid_value"
+  }
+}
+mobility ERR {
+  "error": {
+    "message": "The model 'gpt-image-1' does not exist.",
+    "type": "image_generation_user_error",
+    "param": "model",
+    "code": "invalid_value"
+  }
+}
+bodyweight ERR {
+  "error": {
+    "message": "The model 'gpt-image-1' does not exist.",
+    "type": "image_generation_user_error",
+    "param": "model",
+    "code": "invalid_value"
+  }
+}
+course ERR {
+  "error": {
+    "message": "The model 'gpt-image-1' does not exist.",
+    "type": "image_generation_user_error",
+    "param": "model",
+    "code": "invalid_value"
+  }
+}
